@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+gdpr_erasure.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+gdpr_requests.db
+
+# Test Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Sensitive Data
+api_keys.txt
+credentials.json
+*.key
+*.pem
+
+# Test outputs
+test_results/
+*.json
+!package.json
+!package-lock.json
+
+# Reports (keep only templates)
+*_REPORT.md
+!IMPLEMENTATION_GUIDE.md
+!README.md
+
+# CSV files with real emails
+*.csv
+!test_emails_example.csv
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# OS files
+Thumbs.db
+.DS_Store
